@@ -1,0 +1,168 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  background-color: #f3f0e8;
+  color: #1f1f1f;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+p {
+  overflow-wrap: break-word;
+}
+
+#main {
+  width: 90%;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+#title {
+  margin-bottom: 8px;
+  text-align: center;
+  font-size: 3.5rem;
+  letter-spacing: 0.04em;
+  color: #8f1d1d;
+}
+
+#title + p {
+  margin-top: 0;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+#image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
+  filter: grayscale(100%);
+}
+
+#img-div {
+  margin: 32px 0;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+#img-caption {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+#tribute-info {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+#tribute-info h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+#tribute-info ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+#tribute-info li {
+  margin-bottom: 14px;
+  padding-left: 72px;
+  line-height: 1.6;
+  position: relative;
+}
+
+#tribute-info li strong {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #8f1d1d;
+}
+
+blockquote {
+  margin: 48px 0;
+  padding: 28px 32px;
+  border-left: 5px solid #b22222;
+  background-color: #fff;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+blockquote p {
+  margin: 0;
+}
+
+blockquote footer {
+  margin-top: 16px;
+  text-align: right;
+  font-style: normal;
+  color: #555;
+}
+
+#tribute-link {
+  color: #b22222;
+  font-weight: 700;
+  text-underline-offset: 3px;
+  transition:
+    color 0.2s ease,
+    text-decoration-thickness 0.2s ease;
+}
+
+#tribute-link:hover {
+  text-decoration: underline;
+  color: #641313;
+  text-decoration-thickness: 3px;
+}
+
+.more-info {
+  max-width: 700px;
+  margin: 32px auto 0;
+  text-align: center;
+  line-height: 1.6;
+}
+
+#tribute-link:focus-visible {
+  outline: 3px solid #8f1d1d;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  #main {
+    width: 94%;
+    margin: 20px auto;
+  }
+
+  #title {
+    font-size: 2.2rem;
+  }
+
+  #img-div {
+    padding: 12px;
+  }
+
+  #tribute-info li {
+    padding-left: 60px;
+  }
+
+  blockquote {
+    padding: 20px;
+  }
+}
